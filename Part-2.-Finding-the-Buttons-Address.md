@@ -58,7 +58,7 @@ sudo nano button_test.js
 And copy-paste the following into the file:
 ```javascript
 var dash_button = require('node-dash-button'),
-    dash = dash_button('xx:xx:xx:xx:xx:xx'), # REPLACE WITH YOUR ADDRESS
+    dash = dash_button('xx:xx:xx:xx:xx:xx'), //REPLACE WITH YOUR ADDRESS
     exec = require('child_process').exec;
 
 dash.on('detected', function() {
@@ -72,5 +72,6 @@ Start the script and press your button. You should see "Button pushed!" print ou
 sudo node button_test.js
 ```
 
+Now that we can detect button presses, we can trigger actions based on them!
 
 [<< Part 1: Setting up the Dash Button](Part-1.-Setting-Up-the-Dash-Button) - [Part 3: Triggering an Alert on a Press >>](Part-3.-Triggering-an-Alert-on-a-Press)
