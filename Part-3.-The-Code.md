@@ -24,4 +24,13 @@ You'll notice that on lines 5 and 6 we include the Initial State module and prov
 
 Line 10 is where we actually send data to Initial State. In this case, I've named my bucket "Doorbell" and am streaming "Someone is Here!" at my front door. If you have multiple Dash buttons, you can send them all to the bucket "Doorbell" but name them according to their location (i.e. "Garage Door", "Bedroom", etc.).
 
-Save the script with Ctl-x, y. 
+Save the script with Ctl-x, y.
+
+To test your script, run ```sudo node doorbell.js```. When you press your button, you should be able to go to your Initial State page and see a new bucket named "Doorbell" in the sidebar. 
+
+<p align="center">
+<img width="50%" alt="screen shot 2017-01-04 at 10 57 50 am" src="https://cloud.githubusercontent.com/assets/10930201/21651032/ab422cfa-d26c-11e6-98e0-e64dbb7d34ba.png"></p>
+
+Now let's add a trigger!
+
+[<< Part 3: Initial State](Part-3.-Initial-State) - [Part 4: Your Personal Dashboard and Notifications >>](Part-4.-Your-Personal-Dashboard-and-Notifications)
