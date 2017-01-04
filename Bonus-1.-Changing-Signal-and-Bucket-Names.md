@@ -1,0 +1,6 @@
+If you want to fancy up your Initial State dashboard, adding emojis or changing names entirely is super simple.
+
+To change the name of a tile, simply right-click on the tile and select "Configure". Inside of the Title box that comes up you can put the shortcut for any emoji ([emoji.codes](http://emoji.codes/) is a good resource here).
+
+<p align="center">
+<img width="70%" alt="screen shot 2016-12-29 at 2 01 27 pm" src="https://cloud.githubusercontent.com/assets/10930201/21652099/eb376ef2-d270-11e6-8ae8-f5410d144e28.png"></p>
