@@ -8,4 +8,6 @@ This setup requires the Amazon app, which is available for [iOS](https://itunes.
 
 Close the app. Don't cancel setup; don't hit the x - just close the app. If you accidentally selected a product or are repurposing an old Dash button, just remove the device through the Amazon app and follow these steps again.
 
+<img width="30%" src="https://cloud.githubusercontent.com/assets/10930201/21697281/35af0184-d357-11e6-9eae-c27bd2f4fa94.JPG">If you're looking to change how your button looks, peeling off the label sticker is easy.
+
 [<< Introduction](Home) - [Part 2: Finding the Button's Address >>](Part-2.-Finding-the-Buttons-Address)
