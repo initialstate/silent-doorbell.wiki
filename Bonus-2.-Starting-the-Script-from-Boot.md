@@ -57,6 +57,6 @@ Now exit crontab and reboot the Pi:
 sudo reboot
 ```
 
-Everything should be setup and working!
+Everything should be setup and working! You can also setup a way to monitor running processes on a Pi by following [this tutorial](https://github.com/initialstate/pi-process-dashboard/wiki).
 
 [<< Bonus 1: Changing Signal and Bucket Names](Bonus-1.-Changing-Signal-and-Bucket-Names)
