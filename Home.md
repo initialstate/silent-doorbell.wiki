@@ -1,4 +1,4 @@
-![silentdoorbell](https://cloud.githubusercontent.com/assets/10930201/21696023/c2698578-d351-11e6-8dac-af310298cae7.png)
+![silentdoorbell2](https://cloud.githubusercontent.com/assets/10930201/21697219/f3d521a8-d356-11e6-8dc1-5b9e416f8a0e.png)
 
 Constantly looking out the window so that you can intercept visitors before they ring the doorbell? Tired of the dogs and baby going crazy anytime it rings? Don't want to spend a fortune on a "smart" solution? 
 
