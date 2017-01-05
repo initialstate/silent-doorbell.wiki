@@ -1,0 +1,1 @@
+The script that you have running on your home computer or Pi is the key to our silent doorbell. If something happens like a power outage, we want to make sure that our script gets back up and running. 
