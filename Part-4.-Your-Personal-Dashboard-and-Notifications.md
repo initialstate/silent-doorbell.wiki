@@ -12,7 +12,7 @@ Click "Done" at the bottom of the Triggers tab to save your trigger.
 
 Now you're ready to receive text alerts! Press your button (while the doorbell.js script is running). You should get a text in 8 seconds or less!
 
-<p align="center"><img width="70%" alt="screen shot 2016-12-29 at 2 00 52 pm" src="https://cloud.githubusercontent.com/assets/10930201/21620673/1cb6963a-d1bb-11e6-89d0-e4440260e269.png"></p>
+<p align="center"><img width="60%" alt="doorbelltext" src="https://cloud.githubusercontent.com/assets/10930201/21697445/08add538-d358-11e6-8bba-19bd066272b6.png"></p>
 
 Your silent doorbell is ready to go! If you want to make sure that your script restarts on a power outage, keep reading. I'll also go over adding emojis to your bucket and signal names!
 
