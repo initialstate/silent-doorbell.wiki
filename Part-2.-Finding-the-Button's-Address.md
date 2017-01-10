@@ -11,7 +11,7 @@ To install Node JS on your computer, follow the appropriate instructions:
 * [Windows](http://blog.teamtreehouse.com/install-node-js-npm-windows)
 
 ##Step 2: Install Node-Dash-Button
-Someone somewhere wrote a module just for what we're trying to do called [node-dash-button](https://github.com/hortinstein/node-dash-button). We need to install it, along with the node package manager (npm) and libpcap (enter these commands in the command line):
+Alex Horton wrote a fantastic module just for what we're trying to do called [node-dash-button](https://github.com/hortinstein/node-dash-button). We need to install it, along with the node package manager (npm) and libpcap (enter these commands in the command line):
 ```
 sudo apt-get install npm
 sudo apt-get install libpcap-dev
