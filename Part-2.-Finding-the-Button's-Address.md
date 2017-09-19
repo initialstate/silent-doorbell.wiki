@@ -1,4 +1,4 @@
-##Step 1: Install Node JS
+## Step 1: Install Node JS
 To find (and subsequently use) your Dash button's hardware address, we need to use [Node JS](https://nodejs.org/en/). This can be installed on _any_ computer - Mac, Linux (Raspberry Pi), or Windows. 
 
 Our final project hinges on having a computer that's connected to the same network our button is running an uninterrupted Node script, so keep that in mind when choosing your device. An at-home desktop or Raspberry Pi would be perfect.
@@ -10,7 +10,7 @@ To install Node JS on your computer, follow the appropriate instructions:
 * [Mac OS](http://blog.teamtreehouse.com/install-node-js-npm-mac)
 * [Windows](http://blog.teamtreehouse.com/install-node-js-npm-windows)
 
-##Step 2: Install Node-Dash-Button
+## Step 2: Install Node-Dash-Button
 Alex Horton wrote a fantastic module just for what we're trying to do called [node-dash-button](https://github.com/hortinstein/node-dash-button). We need to install it, along with the node package manager (npm) and libpcap (enter these commands in the command line):
 ```
 sudo apt-get install npm
@@ -19,7 +19,7 @@ npm install node-dash-button
 ```
 >Note: "sudo" may not be necessary if you're installing on something other than a Pi - it's always good to try without it first. If you get a permissions error on install, then you need to use it.
 
-##Step 3: Find the Address
+## Step 3: Find the Address
 To actually find the button's address, we need to run the "findbutton" script inside of the node-dash-button module we installed:
 ```
 cd node_modules/node-dash-button
@@ -47,7 +47,7 @@ Stop the script when you think you see your button on the list with **Ctl-c**. Y
 
 The address that we're looking for is "ac:64:be:8b:ce:86".
 
-##Step 4: Testing Button Presses
+## Step 4: Testing Button Presses
 You can confirm that you found the correct address by writing a simple script to print a message every time the button is pressed.
 
 Create a new script inside of the node-dash-button directory (where you should still be after scanning for the button's address):
