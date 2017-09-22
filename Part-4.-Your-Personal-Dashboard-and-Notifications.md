@@ -16,6 +16,6 @@ Now you're ready to receive text alerts! Press your button (while the doorbell.j
 
 Your silent doorbell is ready to go! If you want to make sure that your script restarts on a power outage, keep reading. I'll also go over adding emojis to your bucket and signal names!
 
-> Note: Triggers are only available on Initial State's [Pro Plan](http://support.initialstate.com/knowledgebase/articles/747096-pricing-tiers). If you don't see the Trigger tab in your bucket settings, it's because you're on a lower tier.
+> Note: Triggers are only available on Initial State's [Individual Plan](http://support.initialstate.com/knowledgebase/articles/747096-pricing-tiers). If you don't see the Trigger tab in your bucket settings, it's because you're on a lower tier.
 
 [<< Part 3: The Code](Part-3.-The-Code) - [Bonus 1: Changing Signal and Bucket Names >>](Bonus-1.-Changing-Signal-and-Bucket-Names)
