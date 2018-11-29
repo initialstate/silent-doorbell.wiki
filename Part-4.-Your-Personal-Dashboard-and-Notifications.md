@@ -1,5 +1,5 @@
 <p align="center">
-<img width="625" alt="trigger" src="https://user-images.githubusercontent.com/43038812/49256840-f3f11400-f3f5-11e8-9547-9bf3cad3e824.png">## 
+<img width="625" alt="trigger" src="https://user-images.githubusercontent.com/43038812/49256840-f3f11400-f3f5-11e8-9547-9bf3cad3e824.png">
 
 "[Triggers](https://support.initialstate.com/hc/en-us/articles/360002992631-Getting-Started-with-Triggers-Step-By-Step-Test-?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Silent%20Doorbell%20-%20%5BFUS%5D%20-%20Trigger%20Support)" are Initial State's version of notifications. They're super easy to add. As you can see in the GIF above, just click "Settings" underneath the Doorbell bucket, and then click on the "Triggers" tab. 
 
