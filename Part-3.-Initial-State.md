@@ -21,7 +21,7 @@ nano stream_test.js
 And copy-paste the following (also found [here](https://github.com/initialstate/silent-doorbell/blob/master/stream_test.js)):
 ```
 var IS = require('initial-state');
-var bucket = IS.bucket('NodeJS SDK Example', 'YOUR_ACCESS_KEY_GOES_HERE');
+var bucket = IS.bucket('NodeJS_SDK_Example', 'YOUR_ACCESS_KEY_GOES_HERE');
 
 // Push event to initial state
 bucket.push('Demo State', 'active');
@@ -54,7 +54,7 @@ node stream_test.js
 ### Step 6: Profit
 Go back to your Initial State account in your web browser. A new data bucket called “NodeJS SDK Example” should have shown up on the left in your log shelf (you may have to refresh the page). Click on this bucket and then click on the Tiles icon to view the test data.
 
-<img width="767" alt="screen shot 2018-11-29 at 2 29 14 pm" src="https://user-images.githubusercontent.com/43038812/49249936-2c3b2700-f3e3-11e8-9496-aa64db9fd307.png">
+<img width="794" alt="node streamer" src="https://user-images.githubusercontent.com/43038812/49256258-ffdbd680-f3f3-11e8-9c1a-5ad31b1693b4.png">
 
 You are now ready to send your button presses to Initial State!
 
