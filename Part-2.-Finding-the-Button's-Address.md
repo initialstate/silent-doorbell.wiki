@@ -6,7 +6,7 @@ Our final project hinges on having a computer that's connected to the same netwo
 I choose to use a Pi 3, but a Pi Zero with a WiFi dongle would work too!
 
 To install Node JS on your computer, follow the appropriate instructions:
-* [Raspberry Pi](https://learn.adafruit.com/node-embedded-development/installing-node-dot-js)
+* [Raspberry Pi](https://blog.wia.io/installing-node-js-on-a-raspberry-pi-3)
 * [Mac OS](http://blog.teamtreehouse.com/install-node-js-npm-mac)
 * [Windows](http://blog.teamtreehouse.com/install-node-js-npm-windows)
 
@@ -20,32 +20,13 @@ npm install node-dash-button
 >Note: "sudo" may not be necessary if you're installing on something other than a Pi - it's always good to try without it first. If you get a permissions error on install, then you need to use it.
 
 ## Step 3: Find the Address
-To actually find the button's address, we need to run the "findbutton" script inside of the node-dash-button module we installed:
-```
-cd node_modules/node-dash-button
-sudo node bin/findbutton
-```
+We've found a simple way to find your dash button address.
 
-You will see something similar to the following start printing in your terminal:
-```
-Watching for arp & udp requests on your local network, please try to press your dash now
-Dash buttons should appear as manufactured by 'Amazon Technologies Inc.'
+First, hold down the button on your dash button for about 5 seconds until the LED begins to slowly strobe blue. On your phone, open your wifi settings and find the 'Amazon Configure Me' wifi. Once connected to this, open your web browser and go to 'http://192.168.0.1'. 
 
-Possible dash hardware address detected: f8:04:2e:2b:eb:45 Manufacturer: SAMSUNG ELECTRO-MECHANICS(THAILAND) Protocol: arp
-```
+<img width="30%" src="https://user-images.githubusercontent.com/43038812/49246511-b632c200-f3da-11e8-9f8b-8c0d21b4a2f1.jpg">
 
-Press the Dash button and look for a listing with Amazon as the Manufacturer:
-```
-Possible dash hardware address detected: 48:51:b7:55:69:14 Manufacturer: Intel Corporate Protocol: arp
-Possible dash hardware address detected: 34:e6:d7:1b:ba:ea Manufacturer: Dell Inc. Protocol: arp
-Possible dash hardware address detected: b8:e8:56:32:c5:94 Manufacturer: Apple Protocol: arp
-Possible dash hardware address detected: 48:51:b7:55:69:14 Manufacturer: Intel Corporate Protocol: arp
-Possible dash hardware address detected: ac:64:be:8b:ce:86 Manufacturer: Amazon Technologies Inc. Protocol: udp
-```
-
-Stop the script when you think you see your button on the list with **Ctl-c**. You may have to push your button a couple times if there are multiple Amazon listings.
-
-The address that we're looking for is "ac:64:be:8b:ce:86".
+The address that we're looking for is MAC address and will look like "ab:64:be:8b:ce:82".
 
 ## Step 4: Testing Button Presses
 You can confirm that you found the correct address by writing a simple script to print a message every time the button is pressed.
