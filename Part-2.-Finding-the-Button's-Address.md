@@ -24,7 +24,7 @@ We've found a simple way to find your dash button address.
 
 First, hold down the button on your dash button for about 5 seconds until the LED begins to slowly strobe blue. On your phone, open your wifi settings and find the 'Amazon Configure Me' wifi. Once connected to this, open your web browser and go to 'http://192.168.0.1'. 
 
-<img width="30%" src="https://user-images.githubusercontent.com/43038812/49246511-b632c200-f3da-11e8-9f8b-8c0d21b4a2f1.jpg">
+<img width="50%" src="https://user-images.githubusercontent.com/43038812/49246511-b632c200-f3da-11e8-9f8b-8c0d21b4a2f1.jpg">
 
 The address that we're looking for is MAC address and will look like "ab:64:be:8b:ce:82".
 
