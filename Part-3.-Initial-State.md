@@ -40,7 +40,7 @@ Before we can run this script, however, we need to add a unique **Access Key** t
 ### Step 4: Access Keys
 On line 2, you will see a line that starts with `var bucket = IS.bucket(...`. This lines creates a new data bucket named “NodeJS SDK Example” and is associated with your account. This association happens because of the second parameter on that same line. Your Initial State account access key is a long series of letters and numbers. If you go to your Initial State account in your web browser, click on your username in the top right, then go to “my account”, you will find your access key at the bottom of the page under “Streaming Access Keys”.
 
-![Access Keys](https://github.com/InitialState/beerfridge/wiki/img/access-keys.png)
+<img width="816" alt="access key" src="https://user-images.githubusercontent.com/43038812/49249188-3825e980-f3e1-11e8-9cb1-321b163dccbf.png">
 
 Every time you create a data stream, that access key will direct that data stream to your account (so don’t share your key with anyone).
 
