@@ -54,7 +54,7 @@ node stream_test.js
 ### Step 6: Profit
 Go back to your Initial State account in your web browser. A new data bucket called “NodeJS SDK Example” should have shown up on the left in your log shelf (you may have to refresh the page). Click on this bucket and then click on the Tiles icon to view the test data.
 
-<img alt="screen shot 2016-12-06 at 4 01 51 pm" src="https://cloud.githubusercontent.com/assets/10930201/20945599/87043e7e-bbcd-11e6-9450-f7c523a5492f.png">
+<img width="767" alt="screen shot 2018-11-29 at 2 29 14 pm" src="https://user-images.githubusercontent.com/43038812/49249936-2c3b2700-f3e3-11e8-9496-aa64db9fd307.png">
 
 You are now ready to send your button presses to Initial State!
 
