@@ -1,7 +1,7 @@
 Before we can use Initial State's triggers, we need to be able to stream from our computer or Pi to a nice dashboard that we can access from our laptop or mobile device.
 
 ### Step 1: Register for Initial State Account
-Go to [https://api.init.st/auth/#/register/](https://api.init.st/auth/#/register/?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Silent%20Doorbell%20-%20%5BSU%5D%20-%20sign%20up) and create a new account.
+Go to [https://iot.app.initialstate.com](https://iot.app.initialstate.com?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Silent%20Doorbell%20-%20%5BSU%5D%20-%20sign%20up) and create a new account.
 
 ### Step 2: Install the ISStreamer
 Install the [Initial State SDK for NodeJS](https://github.com/initialstate/node-initial-state) onto your desktop/laptop/Raspberry Pi:
