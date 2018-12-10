@@ -16,4 +16,4 @@ If you're looking to change how your button looks, peeling off the label sticker
   
 
 
-[<< Introduction](Home) - [Stitching Tips >>](Stitching-Tips)
+[<< Introduction](Home) - [Part 2: Finding the Button's Address >>](Part-2.-Finding-the-Button's-Address)
