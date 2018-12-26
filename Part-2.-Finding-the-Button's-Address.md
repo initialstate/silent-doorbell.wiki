@@ -1,7 +1,7 @@
 ## Step 1: Install Node JS
 To find (and subsequently use) your Dash button's hardware address, we need to use [Node JS](https://nodejs.org/en/). This can be installed on _any_ computer - Mac, Linux (Raspberry Pi), or Windows. 
 
-Our final project hinges on having a computer that's connected to the same network our button is running an uninterrupted Node script, so keep that in mind when choosing your device. An at-home desktop or Raspberry Pi would be perfect.
+Our final project hinges on having a computer that's connected to the same network as our button that is running an uninterrupted Node script, so keep that in mind when choosing your device. An at-home desktop or Raspberry Pi would be perfect.
 
 I choose to use a Pi 3, but a Pi Zero with a WiFi dongle would work too!
 
@@ -11,7 +11,7 @@ To install Node JS on your computer, follow the appropriate instructions:
 * [Windows](http://blog.teamtreehouse.com/install-node-js-npm-windows)
 
 ## Step 2: Install Node-Dash-Button
-Alex Horton wrote a fantastic module just for what we're trying to do called [node-dash-button](https://github.com/hortinstein/node-dash-button). We need to install it, along with the node package manager (npm) and libpcap (enter these commands in the command line):
+Alex Horton wrote a fantastic module just for what we're trying to do called [node-dash-button](https://github.com/hortinstein/node-dash-button). We need to install it, along with the node package manager (npm) and libpcap. Enter these commands in the command line:
 ```
 sudo apt-get install npm
 sudo apt-get install libpcap-dev
@@ -31,7 +31,7 @@ The address that we're looking for is MAC address and will look like "ab:64:be:8
 ## Step 4: Testing Button Presses
 You can confirm that you found the correct address by writing a simple script to print a message every time the button is pressed.
 
-Create a new script inside of the node-dash-button directory (where you should still be after scanning for the button's address):
+Create a new script inside of the node-dash-button directory.
 ```
 sudo nano button_test.js
 ```
@@ -48,11 +48,11 @@ dash.on('detected', function() {
 ```
 Replace the x's on the second line with your newly found button address. Save the file with **Ctl-x, y**.
 
-Start the script and press your button. You should see "Button pushed!" print out.
+Start the script and press your button. 
 ```
 sudo node button_test.js
 ```
 
-Now that we can detect button presses, we can trigger actions based on them!
+You should see "Button pushed!" print out. Now that we can detect button presses, we can trigger actions based on them!
 
 [<< Part 1: Setting up the Dash Button](Part-1.-Setting-Up-the-Dash-Button) - [Part 3: Triggering an Alert on a Press >>](Part-3.-Triggering-an-Alert-on-a-Press)
