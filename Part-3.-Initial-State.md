@@ -38,7 +38,7 @@ Save the script with Ctl-x, y.
 Before we can run this script, however, we need to add a unique **Access Key** to the second line.
 
 ### Step 4: Access Keys
-On line 2, you will see a line that starts with `var bucket = IS.bucket(...`. This lines creates a new data bucket named “NodeJS SDK Example” and is associated with your account. This association happens because of the second parameter on that same line. Your Initial State account access key is a long series of letters and numbers. If you go to your Initial State account in your web browser, click on your username in the top right, then go to “my account”, you will find your access key at the bottom of the page under “Streaming Access Keys”.
+On line 2, you will see a line that starts with `var bucket = IS.bucket(...`. This lines creates a new data bucket named “NodeJS_SDK_Example” and is associated with your account. This association happens because of the second parameter on that same line. Your Initial State account access key is a long series of letters and numbers. If you go to your Initial State account in your web browser, click on your username in the top right, then go to “my settings”, you will find your access key there.
 
 <img width="816" alt="access key" src="https://user-images.githubusercontent.com/43038812/49249188-3825e980-f3e1-11e8-9cb1-321b163dccbf.png">
 
@@ -52,7 +52,7 @@ node stream_test.js
 ```
 
 ### Step 6: Profit
-Go back to your Initial State account in your web browser. A new data bucket called “NodeJS SDK Example” should have shown up on the left in your log shelf (you may have to refresh the page). Click on this bucket and then click on the Tiles icon to view the test data.
+Go back to your Initial State account in your web browser. A new data bucket called “NodeJS_SDK_Example” should have shown up on the left in your log shelf (you may have to refresh the page). Click on this bucket and then click on the Tiles icon to view the test data.
 
 <img width="794" alt="node streamer" src="https://user-images.githubusercontent.com/43038812/49256258-ffdbd680-f3f3-11e8-9c1a-5ad31b1693b4.png">
 
