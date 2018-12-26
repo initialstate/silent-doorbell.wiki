@@ -1,4 +1,4 @@
-## Amazon Dash Button Silent Door Bell
+## Amazon Dash Button Silent Doorbell
 
 - [Introduction](Home)
 - [**Part 1**: Setting up the Dash Button](Part-1.-Setting-Up-the-Dash-Button)
