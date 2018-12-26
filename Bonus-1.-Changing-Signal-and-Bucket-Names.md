@@ -1,6 +1,6 @@
 If you want to fancy up your Initial State dashboard, adding emojis or changing names entirely is super simple.
 
-To change the name of a tile, simply right-click on the tile and select "Configure". Inside of the Title box that comes up you can put the shortcut for any [emoji](https://www.webpagefx.com/tools/emoji-cheat-sheet/). Clicking "Close" at the bottom of the configure window will save your changes.
+To change the name of a tile, simply right-click on the tile and select "edit tile". Inside of the Title box that comes up you can put the shortcut for any [emoji](https://www.webpagefx.com/tools/emoji-cheat-sheet/). Clicking "x" at the top of the configure window will save your changes.
 
 <p align="center">
 <img width="70%" src="https://user-images.githubusercontent.com/43038812/49256415-93150c00-f3f4-11e8-846d-d2e6e328e71f.png">
