@@ -1,4 +1,4 @@
-![door original2](https://user-images.githubusercontent.com/43038812/49258645-c73ffb00-f3fb-11e8-9922-d94a5d36bec6.jpg)
+[![Intro Movie Thumbnail](https://user-images.githubusercontent.com/43038812/50484212-53265200-09bd-11e9-8b95-15041fd82568.jpg)](https://www.youtube.com/watch?v=s8t_jrgTYCE)
 
 Constantly looking out the window so that you can intercept visitors before they ring the doorbell? Tired of the dogs and baby going crazy anytime it rings? Don't want to spend a fortune on a "smart" solution? 
 
